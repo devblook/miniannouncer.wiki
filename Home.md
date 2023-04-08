@@ -1,13 +1,13 @@
 # MiniAnnouncer Wiki
 
 
-Welcome to MiniAnnouncer wiki
+### Welcome to MiniAnnouncer wiki
 
 This wiki is created due to the change of version and configuration formats, it is only applicable for versions higher than 3.0.0 of the plugin.
 
 ***
 
-Platforms:
+### Platforms:
 * [Velocity]()
 * [Paper]()
 * [Coming soon...]()
